@@ -10,7 +10,7 @@ public class WebConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")
-                .allowedOrigins("*") // This allows ALL domains (best for hackathon speed)
+                .allowedOrigins("https://mm-tracker-guvi.vercel.app") // This allows ALL domains (best for hackathon speed)
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                 .allowedHeaders("*");
     }
